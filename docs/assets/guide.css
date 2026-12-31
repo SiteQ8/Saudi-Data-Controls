@@ -1,7 +1,7 @@
 /* The notice and the tour. */
 .sq {
   --bg: var(--sheet); --edge: var(--line); --soft: var(--mute); --on: var(--on-accent); --accent-ink: var(--accent); --link: var(--accent); --shade: rgba(9,22,30,.62);
-  box-sizing: border-box; color: var(--ink); font-family: 'Rubik', system-ui, sans-serif; font-size: 1rem; font-weight: 400; line-height: 1.7; letter-spacing: 0; text-align: start; text-transform: none;
+  box-sizing: border-box; color: var(--ink); font-family: 'Readex Pro', system-ui, sans-serif; font-size: 1rem; font-weight: 400; line-height: 1.7; letter-spacing: 0; text-align: start; text-transform: none;
 }
 .sq *, .sq *::before, .sq *::after { box-sizing: border-box; }
 .sq :is(h2, p) { all: unset; display: block; }
