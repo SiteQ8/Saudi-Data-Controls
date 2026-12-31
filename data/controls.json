@@ -589,8 +589,8 @@
      "items": [
       {
        "id": "2-5-1-1",
-       "ar": "تشفير البيانات عند الإنشاء والتخزين والمشاركة وعلى كامل الاتصال الشبكي وفق المستوى المتقدم من المعايير الوطنية للتشفير NCS-1:2020.",
-       "en": "Encrypt data when it is created, stored and shared, and across the network, at the advanced level of the National Cryptographic Standards (NCS-1:2020).",
+       "ar": "تشفير البيانات عند الإنشاء والتخزين والمشاركة وعلى كامل الاتصال الشبكي وفق المستوى المتقدم من المعايير الوطنية للتشفير NCS-1:2020، وقد حلت محلها NCS-2:2026.",
+       "en": "Encrypt data when it is created, stored and shared, and across the network, at the advanced level of the National Cryptographic Standards (NCS-1:2020), since replaced by NCS-2:2026.",
        "levels": "ST",
        "stages": "CSHU",
        "page_ar": 15,
@@ -598,8 +598,8 @@
       },
       {
        "id": "2-5-1-2",
-       "ar": "تشفير البيانات عند الإنشاء والتخزين والمشاركة وعلى كامل الاتصال الشبكي وفق المستوى الأساسي من المعايير الوطنية للتشفير NCS-1:2020.",
-       "en": "Encrypt data when it is created, stored and shared, and across the network, at the moderate level of the National Cryptographic Standards (NCS-1:2020).",
+       "ar": "تشفير البيانات عند الإنشاء والتخزين والمشاركة وعلى كامل الاتصال الشبكي وفق المستوى الأساسي من المعايير الوطنية للتشفير NCS-1:2020، وقد حلت محلها NCS-2:2026.",
+       "en": "Encrypt data when it is created, stored and shared, and across the network, at the moderate level of the National Cryptographic Standards (NCS-1:2020), since replaced by NCS-2:2026.",
        "levels": "C",
        "stages": "CSHU",
        "page_ar": 15,

@@ -18,7 +18,7 @@ The Data Cybersecurity Controls come from the National Cybersecurity Authority (
 | Review of the privilege lists | Every year | Every year | Every three months |
 | Configuration and hardening review | Every year | Every year | Every six months |
 | Personal devices | Under MDM | Under MDM | Prohibited |
-| Encryption level (NCS-1:2020) | Not set | Moderate | Advanced |
+| Encryption level (NCS-1:2020, now NCS-2:2026) | Not set | Moderate | Advanced |
 
 A requirement here is a subcontrol, or a main control that has none. The document has 19 main controls and 47 subcontrols. The Essential Cybersecurity Controls (ECC) have to be met as well.
 
@@ -121,7 +121,7 @@ These controls are part of the chapter on laws and standards in [Cybersecurity i
 | مراجعة قوائم الصلاحيات | كل سنة | كل سنة | كل ثلاثة أشهر |
 | مراجعة الإعدادات والتحصين | كل سنة | كل سنة | كل ستة أشهر |
 | الأجهزة الشخصية | تحت نظام MDM | تحت نظام MDM | ممنوعة |
-| مستوى التشفير حسب NCS-1:2020 | لم يحدد | الأساسي | المتقدم |
+| مستوى التشفير حسب NCS-1:2020، وحلت محلها NCS-2:2026 | لم يحدد | الأساسي | المتقدم |
 
 المتطلب هنا هو كل ضابط فرعي، ومعه كل ضابط أساسي ليس تحته ضوابط فرعية، وفي الوثيقة 19 ضابطا أساسيا و47 فرعيا، والضوابط الأساسية ECC لازمة معها.
 
