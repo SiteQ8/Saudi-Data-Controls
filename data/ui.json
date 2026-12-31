@@ -1,0 +1,610 @@
+{
+ "skip": {
+  "ar": "انتقل إلى المتطلبات",
+  "en": "Skip to the requirements"
+ },
+ "must": {
+  "ar": "ملزم",
+  "en": "Mandatory"
+ },
+ "t_list": {
+  "ar": "المتطلبات",
+  "en": "Requirements"
+ },
+ "t_dates": {
+  "ar": "المواعيد",
+  "en": "Dates"
+ },
+ "t_report": {
+  "ar": "التقرير",
+  "en": "Report"
+ },
+ "t_sources": {
+  "ar": "المصادر",
+  "en": "Sources"
+ },
+ "search": {
+  "ar": "ابحث في المتطلبات",
+  "en": "Search the requirements"
+ },
+ "filter": {
+  "ar": "عرض",
+  "en": "Show"
+ },
+ "f_must": {
+  "ar": "الملزم",
+  "en": "Mandatory"
+ },
+ "f_open": {
+  "ar": "المتبقي",
+  "en": "Left"
+ },
+ "f_all": {
+  "ar": "الكل",
+  "en": "All"
+ },
+ "nothing": {
+  "ar": "لا يوجد متطلب بهذا الوصف، فغير البحث أو العرض.",
+  "en": "No requirement matches. Change the search or the filter."
+ },
+ "page": {
+  "ar": "صفحة {n}",
+  "en": "Page {n}"
+ },
+ "ecc": {
+  "ar": "يكمل {n} من ECC",
+  "en": "Extends ECC {n}"
+ },
+ "owner": {
+  "ar": "المسؤول",
+  "en": "Owner"
+ },
+ "ev_field": {
+  "ar": "مكان الدليل",
+  "en": "Where the evidence is"
+ },
+ "evidence": {
+  "ar": "أدلة مقترحة",
+  "en": "Suggested evidence"
+ },
+ "ours": {
+  "ar": "الأدلة اقتراح منا وليست من نص الهيئة.",
+  "en": "The evidence is our suggestion and not the text of the NCA."
+ },
+ "counted": {
+  "ar": "يحسب المطبق كاملا والجزئي نصفا، وما لم تقيمه يحسب غير مطبق.",
+  "en": "Met counts as one, partly met as half, and what you have not assessed counts as not met."
+ },
+ "first": {
+  "ar": "ابدأ بهذه",
+  "en": "Start with these"
+ },
+ "all_met": {
+  "ar": "طبقت كل ما يلزمك.",
+  "en": "You have met everything that binds you."
+ },
+ "st_done": {
+  "ar": "مطبق",
+  "en": "Met"
+ },
+ "st_partial": {
+  "ar": "جزئيا",
+  "en": "Partly"
+ },
+ "st_missing": {
+  "ar": "غير مطبق",
+  "en": "Not met"
+ },
+ "st_na": {
+  "ar": "لا ينطبق",
+  "en": "Does not apply"
+ },
+ "st_open": {
+  "ar": "لم يقيم",
+  "en": "Not assessed"
+ },
+ "entity": {
+  "ar": "اسم جهتك",
+  "en": "Your entity"
+ },
+ "done_n": {
+  "ar": "طبق {n} من {m}",
+  "en": "{n} of {m} met"
+ },
+ "e_1": {
+  "ar": "كل شهر",
+  "en": "Every month"
+ },
+ "e_3": {
+  "ar": "كل ثلاثة أشهر",
+  "en": "Every three months"
+ },
+ "e_6": {
+  "ar": "كل ستة أشهر",
+  "en": "Every six months"
+ },
+ "ics": {
+  "ar": "أضفها إلى تقويمك",
+  "en": "Add them to your calendar"
+ },
+ "c_when": {
+  "ar": "الموعد",
+  "en": "Date"
+ },
+ "c_task": {
+  "ar": "العمل",
+  "en": "Task"
+ },
+ "c_every": {
+  "ar": "التكرار",
+  "en": "How often"
+ },
+ "rep_t": {
+  "ar": "تقرير الجاهزية",
+  "en": "Readiness report"
+ },
+ "rep_for": {
+  "ar": "الجهة",
+  "en": "Entity"
+ },
+ "rep_level": {
+  "ar": "تصنيف البيانات",
+  "en": "Data class"
+ },
+ "rep_date": {
+  "ar": "تاريخ التقرير",
+  "en": "Report date"
+ },
+ "rep_unset": {
+  "ar": "لم يحدد",
+  "en": "Not set"
+ },
+ "c_control": {
+  "ar": "الرقم",
+  "en": "Number"
+ },
+ "c_topic": {
+  "ar": "الموضوع",
+  "en": "Topic"
+ },
+ "c_text": {
+  "ar": "المتطلب",
+  "en": "Requirement"
+ },
+ "c_page": {
+  "ar": "الصفحة",
+  "en": "Page"
+ },
+ "c_must": {
+  "ar": "الإلزام",
+  "en": "Status in the document"
+ },
+ "c_status": {
+  "ar": "الحالة",
+  "en": "Result"
+ },
+ "c_owner": {
+  "ar": "المسؤول",
+  "en": "Owner"
+ },
+ "c_evidence": {
+  "ar": "الدليل",
+  "en": "Evidence"
+ },
+ "print": {
+  "ar": "اطبع التقرير",
+  "en": "Print the report"
+ },
+ "save": {
+  "ar": "احفظ التقييم",
+  "en": "Save the assessment"
+ },
+ "open": {
+  "ar": "افتح تقييما محفوظا",
+  "en": "Open a saved assessment"
+ },
+ "csv": {
+  "ar": "نزل السجل لبرنامج Excel",
+  "en": "Download the register for Excel"
+ },
+ "clear": {
+  "ar": "امسح التقييم",
+  "en": "Clear the assessment"
+ },
+ "sure": {
+  "ar": "سيمسح كل ما كتبته في كل التصنيفات من هذا الجهاز، فهل تريد المتابعة؟",
+  "en": "Everything you entered for every class will be erased from this device. Continue?"
+ },
+ "saved": {
+  "ar": "نزل الملف",
+  "en": "File downloaded"
+ },
+ "cleared": {
+  "ar": "مسح التقييم",
+  "en": "Assessment cleared"
+ },
+ "opened": {
+  "ar": "فتح التقييم",
+  "en": "Assessment opened"
+ },
+ "badfile": {
+  "ar": "هذا الملف ليس تقييما محفوظا من هذه الأداة.",
+  "en": "This file is not an assessment saved by this tool."
+ },
+ "src_t": {
+  "ar": "الوثيقة الرسمية",
+  "en": "The official document"
+ },
+ "src_p": {
+  "ar": "أصدرتها الهيئة الوطنية للأمن السيبراني، والنص العربي هو المعتمد، وصياغة المتطلبات هنا مختصرة منا.",
+  "en": "Issued by the National Cybersecurity Authority (NCA). The Arabic text is the one that counts, and the wording here is our own short version."
+ },
+ "src_ar": {
+  "ar": "النص العربي",
+  "en": "The Arabic text"
+ },
+ "src_en": {
+  "ar": "النص الإنجليزي",
+  "en": "The English text"
+ },
+ "src_page": {
+  "ar": "صفحة الضوابط في موقع الهيئة",
+  "en": "The page of the controls on the NCA site"
+ },
+ "src_fine": {
+  "ar": "جدول المخالفات والعقوبات",
+  "en": "The schedule of violations and penalties"
+ },
+ "fine_t": {
+  "ar": "غرامة عدم الالتزام",
+  "en": "The fine for not complying"
+ },
+ "fine_size": {
+  "ar": "حجم المنشأة",
+  "en": "Company size"
+ },
+ "fine_from": {
+  "ar": "من",
+  "en": "From"
+ },
+ "fine_to": {
+  "ar": "إلى",
+  "en": "To"
+ },
+ "fine_unit": {
+  "ar": "المبالغ بالريال السعودي.",
+  "en": "Amounts are in Saudi riyals."
+ },
+ "size_1": {
+  "ar": "متناهية الصغر",
+  "en": "Micro"
+ },
+ "size_2": {
+  "ar": "صغيرة",
+  "en": "Small"
+ },
+ "size_3": {
+  "ar": "متوسطة",
+  "en": "Medium"
+ },
+ "size_4": {
+  "ar": "كبيرة",
+  "en": "Large"
+ },
+ "private": {
+  "ar": "يبقى ما تكتبه في متصفحك ولا يرسل إلى أي مكان.",
+  "en": "What you enter stays in your browser and is sent nowhere."
+ },
+ "indep": {
+  "ar": "أداة مستقلة من عمل علي العنزي، لا صلة لها بالهيئة ولم تعتمدها.",
+  "en": "An independent tool by Ali AlEnezi. It has no link to the NCA and is not endorsed by it."
+ },
+ "code": {
+  "ar": "الكود على GitHub",
+  "en": "Code on GitHub"
+ },
+ "theme": {
+  "ar": "غير المظهر",
+  "en": "Change the theme"
+ },
+ "tabs": {
+  "ar": "أقسام الأداة",
+  "en": "Sections of the tool"
+ },
+ "left": {
+  "ar": "المتبقي عليك",
+  "en": "left for you"
+ },
+ "k_must": {
+  "ar": "ملزم",
+  "en": "Mandatory"
+ },
+ "k_done": {
+  "ar": "مطبق",
+  "en": "Met"
+ },
+ "k_partial": {
+  "ar": "مطبق جزئيا",
+  "en": "Partly met"
+ },
+ "k_missing": {
+  "ar": "غير مطبق",
+  "en": "Not met"
+ },
+ "start": {
+  "ar": "تاريخ آخر تنفيذ",
+  "en": "Last done on"
+ },
+ "title": {
+  "ar": "ضوابط الأمن السيبراني للبيانات في السعودية",
+  "en": "Saudi data cybersecurity controls"
+ },
+ "edition": {
+  "ar": "الوثيقة DCC-1:2022",
+  "en": "Document DCC-1:2022"
+ },
+ "ask_h": {
+  "ar": "ما تصنيف البيانات التي تحميها؟",
+  "en": "How is the data you protect classified?"
+ },
+ "lead": {
+  "ar": "تحدد DCC-1:2022 ما يلزمك بحسب تصنيف البيانات، من إنشائها حتى إتلافها.",
+  "en": "DCC-1:2022 sets what binds you by the class of the data, from the day it is created until it is disposed of."
+ },
+ "level": {
+  "ar": "تصنيف البيانات",
+  "en": "Class of the data"
+ },
+ "lv_P": {
+  "ar": "عام",
+  "en": "Public"
+ },
+ "lv_C": {
+  "ar": "مقيد",
+  "en": "Confidential"
+ },
+ "lv_S": {
+  "ar": "سري",
+  "en": "Secret"
+ },
+ "lv_T": {
+  "ar": "سري للغاية",
+  "en": "Top secret"
+ },
+ "consult": {
+  "ar": "نستعين بشركة استشارية في مشروع استراتيجي عالي الحساسية على المستوى الوطني",
+  "en": "We use a consultancy on a highly sensitive strategic project at the national level"
+ },
+ "pick": {
+  "ar": "اختر تصنيف البيانات ليظهر ما يلزمك.",
+  "en": "Choose the class of the data to see what binds you."
+ },
+ "made": {
+  "ar": "الضوابط الفرعية منها {s}، والبقية ضوابط أساسية ليس تحتها ضوابط فرعية.",
+  "en": "{s} are subcontrols. The rest are main controls that have no subcontrols."
+ },
+ "equal": {
+  "ar": "تتساوى متطلبات السري والسري للغاية.",
+  "en": "Secret and top secret data carry the same requirements."
+ },
+ "each": {
+  "ar": "إن كان لديك أكثر من تصنيف فقيم كل واحد على حدة، والأداة تحفظ نتيجة كل تصنيف وحدها.",
+  "en": "If you hold more than one class, assess each on its own. The tool keeps a separate result for each."
+ },
+ "fits": {
+  "ar": "هل تسري الضوابط على جهتك؟",
+  "en": "Do the controls apply to you?"
+ },
+ "fits_1": {
+  "ar": "تسري على الجهات الحكومية في المملكة وشركاتها والجهات التابعة لها، وعلى الجهات الخاصة التي تملك بنية تحتية وطنية حساسة أو تشغلها أو تستضيفها، وتشجع الهيئة غيرها على الاستفادة منها.",
+  "en": "They apply to government entities in the Kingdom with their companies and affiliates, and to private entities that own, operate or host critical national infrastructure. The NCA encourages others to use them."
+ },
+ "fits_2": {
+  "ar": "وتشمل البيانات الورقية والرقمية بكل أشكالها، وهي امتداد للضوابط الأساسية ECC فيلزم تطبيقها معها.",
+  "en": "They cover data in every form, on paper and digital. They extend the Essential Cybersecurity Controls (ECC), which have to be met as well."
+ },
+ "g_C": {
+  "ar": "الإنشاء",
+  "en": "Create"
+ },
+ "g_S": {
+  "ar": "التخزين",
+  "en": "Store"
+ },
+ "g_H": {
+  "ar": "المشاركة",
+  "en": "Share"
+ },
+ "g_U": {
+  "ar": "الاستخدام",
+  "en": "Use"
+ },
+ "g_D": {
+  "ar": "الإتلاف",
+  "en": "Dispose"
+ },
+ "k_off": {
+  "ar": "غير ملزم لهذا التصنيف",
+  "en": "Not required for this class"
+ },
+ "k_free": {
+  "ar": "لم يذكر جدول الوثيقة مرحلته",
+  "en": "Stage not given in the document"
+ },
+ "not": {
+  "ar": "غير ملزم لهذا التصنيف",
+  "en": "Not required for this class"
+ },
+ "t_forms": {
+  "ar": "النماذج",
+  "en": "Forms"
+ },
+ "t_diff": {
+  "ar": "الفرق بين التصنيفات",
+  "en": "Class by class"
+ },
+ "met": {
+  "ar": "من متطلبات هذا التصنيف مطبق",
+  "en": "of the requirements for this class are met"
+ },
+ "stages": {
+  "ar": "المراحل: {n}",
+  "en": "Stages: {n}"
+ },
+ "card_t": {
+  "ar": "بطاقة التعامل مع البيانات",
+  "en": "Data handling card"
+ },
+ "card_p": {
+  "ar": "ما على الموظف في كل مرحلة عند هذا التصنيف، وزعها على من يعمل على البيانات بعد أن تراجعها.",
+  "en": "What staff do at each stage for this class of data. Review it, then give it to the people who work on the data."
+ },
+ "card_b": {
+  "ar": "نزل البطاقة بصيغة Word",
+  "en": "Download the card as a Word file"
+ },
+ "card_o": {
+  "ar": "صياغة البطاقة منا وهي مبنية على الضوابط المذكورة أرقامها.",
+  "en": "The wording of the card is ours. It is based on the controls whose numbers it shows."
+ },
+ "forms_t": {
+  "ar": "نماذج أخرى",
+  "en": "Other forms"
+ },
+ "fm_contract": {
+  "ar": "ملحق حماية البيانات للعقود",
+  "en": "Data protection annex for contracts"
+ },
+ "fm_contract_p": {
+  "ar": "بنود يلتزم بها الطرف الخارجي، ومع كل بند رقم الضابط الذي يستند إليه.",
+  "en": "Clauses the third party commits to, each with the number of the control behind it."
+ },
+ "fm_sharing": {
+  "ar": "سجل مشاركة البيانات",
+  "en": "Data sharing log"
+ },
+ "fm_sharing_p": {
+  "ar": "يطلبه الضابط 3-1-1-3 لكل مشاركة مع طرف خارجي.",
+  "en": "Subcontrol 3-1-1-3 asks for it each time data goes to a third party."
+ },
+ "fm_disposal": {
+  "ar": "سجل الإتلاف والحذف الآمن",
+  "en": "Disposal and erasure log"
+ },
+ "fm_disposal_p": {
+  "ar": "يطلبه الضابط 2-6-1-5 لكل عملية إتلاف أو حذف.",
+  "en": "Subcontrol 2-6-1-5 asks for it for all disposal and erasure."
+ },
+ "fm_get": {
+  "ar": "نزله بصيغة Word",
+  "en": "Download as a Word file"
+ },
+ "fm_no": {
+  "ar": "لا تلزم الوثيقة به للبيانات العامة.",
+  "en": "The document does not require it for public data."
+ },
+ "dates_t": {
+  "ar": "مواعيد المراجعة والتحديث",
+  "en": "Review and update dates"
+ },
+ "dates_p": {
+  "ar": "تحسب من تاريخ آخر تنفيذ لسنة قادمة، وما كانت مدته أطول من سنة يظهر موعده الأول، وإن وافق الموعد يوم الجمعة أو السبت قدمته الأداة إلى الخميس.",
+  "en": "Counted for the coming year from the day the work was last done. Work with a longer interval shows its first date. A date on a Friday or Saturday moves back to Thursday."
+ },
+ "now_p": {
+  "ar": "أما التحديثات الأمنية فتطبق في هذا التصنيف فور إطلاقها، فلا موعد لها هنا.",
+  "en": "For this class security patches are applied as soon as they are announced, so they have no date here."
+ },
+ "e_0": {
+  "ar": "فورا",
+  "en": "Immediately"
+ },
+ "e_12": {
+  "ar": "كل سنة",
+  "en": "Every year"
+ },
+ "e_24": {
+  "ar": "كل سنتين",
+  "en": "Every two years"
+ },
+ "e_36": {
+  "ar": "كل ثلاث سنوات",
+  "en": "Every three years"
+ },
+ "diff_t": {
+  "ar": "ما الذي يتغير مع التصنيف",
+  "en": "What changes with the class"
+ },
+ "diff_n": {
+  "ar": "عدد المتطلبات الملزمة",
+  "en": "Mandatory requirements"
+ },
+ "diff_c": {
+  "ar": "ومع شركة استشارية في مشروع وطني حساس",
+  "en": "With a consultancy on a sensitive national project"
+ },
+ "diff_b": {
+  "ar": "الأجهزة الشخصية BYOD",
+  "en": "Personal devices (BYOD)"
+ },
+ "byod_1": {
+  "ar": "مسموحة تحت نظام MDM",
+  "en": "Allowed under MDM"
+ },
+ "byod_2": {
+  "ar": "ممنوعة",
+  "en": "Prohibited"
+ },
+ "diff_e": {
+  "ar": "مستوى التشفير",
+  "en": "Encryption level"
+ },
+ "enc_0": {
+  "ar": "لم يحدد",
+  "en": "Not set"
+ },
+ "enc_1": {
+  "ar": "الأساسي",
+  "en": "Moderate"
+ },
+ "enc_2": {
+  "ar": "المتقدم",
+  "en": "Advanced"
+ },
+ "add_C": {
+  "ar": "ما يبدأ من البيانات المقيدة",
+  "en": "What starts with confidential data"
+ },
+ "add_S": {
+  "ar": "ما يبدأ من البيانات السرية",
+  "en": "What starts with secret data"
+ },
+ "c_ecc": {
+  "ar": "الضابط المقابل في ECC",
+  "en": "ECC control"
+ },
+ "c_not": {
+  "ar": "غير مطلوب",
+  "en": "Not required"
+ },
+ "dif_1": {
+  "ar": "يرقم جدول دورة حياة البيانات ضوابط الشركات الاستشارية من 3-2-1-1 إلى 3-2-1-7، وأرقامها في متن الوثيقة من 3-1-2-1 إلى 3-1-2-7، فاعتمدنا المتن.",
+  "en": "The lifecycle table numbers the consultancy controls 3-2-1-1 to 3-2-1-7. In the body of the document they are 3-1-2-1 to 3-1-2-7, and we follow the body."
+ },
+ "dif_2": {
+  "ar": "لا يذكر الجدول نفسه الضابطين 2-6-2 و3-1-2-8، فأظهرناهما في الصورة بخط متقطع.",
+  "en": "The same table leaves out 2-6-2 and 3-1-2-8. The picture shows them with a dashed line."
+ },
+ "dif_3": {
+  "ar": "تشير الوثيقة إلى أرقام الضوابط الأساسية في ECC-1:2018، وقد صدر بعدها ECC-2:2024، فراجع الأرقام المقابلة فيه.",
+  "en": "The document refers to control numbers in ECC-1:2018. ECC-2:2024 has come out since, so check the matching numbers there."
+ },
+ "dif_h": {
+  "ar": "ملاحظات على الوثيقة",
+  "en": "Notes on the document"
+ },
+ "fine_p": {
+  "ar": "يعد جدول الهيئة عدم الالتزام بضوابط الأمن السيبراني للبيانات مخالفة عالية الجسامة، وتختلف غرامتها بحجم المنشأة.",
+  "en": "The NCA schedule treats not complying with the data controls as a high severity violation. The fine depends on the size of the company."
+ }
+}
